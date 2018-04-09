@@ -6,3 +6,5 @@ To create an asset from an issue we neet post special comment with all the asset
 
  * Navigate to the issue you want to convert into an asset
  * Post a new comment with the instru
+
+![Basic flow 1](https://github.com/gbrian/repofunding/raw/master/assets/basic_flow_1.PNG)
